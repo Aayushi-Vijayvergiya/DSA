@@ -2,9 +2,9 @@
 using namespace std;
 
 int main(){
-    int n = 6;
-    int arr[n] = {2, 5, 1, 6, 7, 4};
-
+    vector<int> arr = {2, 5, 1, 6, 7, 4};
+    int n = arr.size();
+    
     int largest = arr[0];
     for(int i = 0; i < n; i++){
         if(arr[i] > largest){

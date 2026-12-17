@@ -2,8 +2,9 @@
 using namespace std;
 
 int main(){
-    int n = 6;
-    int arr[n] = {1, 1, 2, 2, 2, 3, 3};
+    
+    vector<int> arr = {1, 1, 2, 2, 2, 3, 3};
+    int n = arr.size();
     int i = 0;
     for(int j = 1; j < n; j++){
         if(arr[j] != arr[i]){
