@@ -18,5 +18,5 @@ int main(){
     }
 }
 
-// TC = Nlog(N/2 + 1) + O(N/2 + 1)
-// SC = O(N/2 + 1)
+// TC = O(3N)
+// SC = O(maxi)
